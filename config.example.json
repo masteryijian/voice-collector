@@ -1,0 +1,36 @@
+{
+  "audio": {
+    "device": null,
+    "sample_rate": 16000,
+    "vad_threshold": 0.55,
+    "pre_roll_ms": 500,
+    "speech_start_ms": 192,
+    "silence_stop_ms": 1000,
+    "minimum_clip_ms": 500,
+    "maximum_clip_seconds": 120
+  },
+  "storage": {
+    "data_dir": "~/VoiceCollectorData",
+    "format": "opus",
+    "retention_days": 30,
+    "maximum_disk_gb": 20
+  },
+  "web": {
+    "host": "127.0.0.1",
+    "port": 8765
+  },
+  "transcription": {
+    "enabled": true,
+    "binary": "whisper-cli",
+    "model": "~/VoiceCollectorData/models/ggml-small.bin",
+    "language": "auto",
+    "threads": 6,
+    "poll_seconds": 2,
+    "maximum_attempts": 3
+  },
+  "mobile": {
+    "enabled": false,
+    "upload_token": "",
+    "maximum_upload_mb": 100
+  }
+}

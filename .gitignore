@@ -1,0 +1,30 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Runtime data and secrets
+config.json
+*.sqlite
+*.sqlite3
+*.db
+*.wav
+*.m4a
+*.opus
+*.mp3
+models/
+VoiceCollectorData/
+*.log
+
+# Apple/Xcode user and build state
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+*.moved-aside
+*.xccheckout
+*.xcscmblueprint
